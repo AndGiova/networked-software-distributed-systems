@@ -7,7 +7,9 @@ Throughout the course, six different distributed, networked, and concurrent comp
 ---
 
 Each technology folder follows the same layout:
+
 Assignment: Problem specification and requirements for the timed in-class evaluation lab.
+
 Solution: Code, configuration files, and workflows implemented by our 3-student team.
 
 ## 🛠️ Technologies Covered
