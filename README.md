@@ -10,7 +10,16 @@ Each technology folder follows the same layout:
 Assignment: Problem specification and requirements for the timed in-class evaluation lab.
 Solution: Code, configuration files, and workflows implemented by our 3-student team.
 
-🛠️ Technologies CoveredFolderTechnologyParadigm / DomainAkka/AkkaActor Model: Concurrent, distributed, and fault-tolerant systems based on asynchronous message passing.   Kafka/Apache KafkaDistributed Message Queues: High-throughput, fault-tolerant event streaming and publish-subscribe messaging.   Node-RED/Node-REDComputing Continuum: Flow-based programming tool for wiring together hardware devices, APIs, and online services across edge and cloud.   Spark/Apache SparkBig Data Processing: Distributed in-memory data processing and analytics over large-scale datasets.   MPI/MPI (Message Passing Interface)Parallel & Distributed Computing: Standardized message-passing interface for high-performance parallel execution across compute nodes.   Contiki-NG/Contiki-NGInternet of Things (IoT): Open-source operating system for next-generation, resource-constrained embedded IoT devices and wireless sensor networks.  
+## 🛠️ Technologies Covered
+
+| Folder | Technology | Paradigm / Domain |
+| :--- | :--- | :--- |
+| `Akka/` | **Akka** | **Actor Model:** Concurrent, distributed, and fault-tolerant systems based on asynchronous message passing. |
+| `Kafka/` | **Apache Kafka** | **Distributed Message Queues:** High-throughput, fault-tolerant event streaming and publish-subscribe messaging. |
+| `Node-RED/` | **Node-RED** | **Computing Continuum:** Flow-based programming tool for wiring together hardware devices, APIs, and online services across edge and cloud. |
+| `Spark/` | **Apache Spark** | **Big Data Processing:** Distributed in-memory data processing and analytics over large-scale datasets. |
+| `MPI/` | **MPI (Message Passing Interface)** | **Parallel & Distributed Computing:** Standardized message-passing interface for high-performance parallel execution across compute nodes. |
+| `Contiki-NG/` | **Contiki-NG** | **Internet of Things (IoT):** Open-source operating system for next-generation, resource-constrained embedded IoT devices and wireless sensor networks. |
 
 👤 Author
 Andrea Giovanelli
